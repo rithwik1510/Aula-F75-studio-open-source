@@ -1,0 +1,12 @@
+/target/
+/apps/desktop/dist/
+/apps/desktop/node_modules/
+/apps/desktop/src-tauri/gen/
+*.tsbuildinfo
+/.idea/
+/.vscode/
+*.pcap
+*.pcapng
+*.log
+/f75-*.jsonl
+/evidence/private/

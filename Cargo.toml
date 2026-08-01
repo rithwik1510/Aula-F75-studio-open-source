@@ -1,0 +1,10 @@
+[workspace]
+members = [
+    "apps/desktop/src-tauri",
+    "crates/f75-capture",
+    "crates/f75-device",
+    "crates/f75-profile",
+    "crates/f75-protocol",
+    "crates/hid-probe",
+]
+resolver = "2"
