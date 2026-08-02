@@ -1,0 +1,9 @@
+[package]
+name = "f75-protocol"
+version = "0.1.0"
+edition = "2024"
+description = "Typed packet codec for the AULA F75 HID protocol"
+publish = false
+
+[dependencies]
+
