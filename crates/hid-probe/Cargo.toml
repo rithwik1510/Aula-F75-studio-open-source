@@ -1,0 +1,17 @@
+[package]
+name = "f75-hid-probe"
+version = "0.1.0"
+edition = "2024"
+description = "Guarded HID evidence and verified lighting test tool for the AULA F75"
+publish = false
+
+[dependencies]
+f75-capture = { path = "../f75-capture" }
+f75-protocol = { path = "../f75-protocol" }
+hidapi = "2.6"
+windows-sys = { version = "0.61", features = [
+    "Win32_Devices_HumanInterfaceDevice",
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+] }
