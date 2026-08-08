@@ -1,0 +1,15 @@
+[package]
+name = "f75-capture"
+version = "0.1.0"
+edition = "2024"
+description = "Append-only capture and deterministic replay format for F75 protocol research"
+publish = false
+
+[dependencies]
+chrono = { version = "0.4.45", features = ["serde"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+uuid = { version = "1.24.0", features = ["v4"] }
+
+[dev-dependencies]
+tempfile = "3.27.0"

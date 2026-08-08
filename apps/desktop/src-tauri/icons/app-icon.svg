@@ -1,0 +1,21 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shell" x1="72" y1="56" x2="426" y2="464" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B3038"/>
+      <stop offset="1" stop-color="#101217"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="143" y1="136" x2="371" y2="379" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8A64"/>
+      <stop offset="1" stop-color="#F2532E"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity=".42"/>
+    </filter>
+  </defs>
+  <rect x="32" y="32" width="448" height="448" rx="112" fill="url(#shell)" filter="url(#shadow)"/>
+  <rect x="33" y="33" width="446" height="446" rx="111" stroke="white" stroke-opacity=".08" stroke-width="2"/>
+  <path d="M142 136H291V188H200V234H277V284H200V379H142V136Z" fill="#F4F5F6"/>
+  <path d="M303 136H371V190H303V136ZM303 213H371V379H303V213Z" fill="url(#accent)"/>
+  <circle cx="337" cy="315" r="15" fill="#15181D"/>
+  <circle cx="337" cy="315" r="6" fill="#FF8A64"/>
+</svg>
