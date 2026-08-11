@@ -1,0 +1,1 @@
+{"schemaVersion":1,"timestampUtc":"2026-07-26T08:44:02.565Z","sessionId":"87bd22f5-4960-445e-8692-5947768857a2","sequence":0,"transport":"wired USB inventory","endpoint":"known F75 wired VID/PID candidates","direction":"event","operation":"inventory","bytesHex":"","result":"matched 0 HID endpoints","elapsedMs":null}
